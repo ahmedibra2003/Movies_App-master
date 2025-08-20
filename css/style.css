@@ -1,0 +1,34 @@
+/* custom scroll bar */
+html::-webkit-scrollbar {
+  width: 0.5rem;
+  background-color: var(--text-color);
+}
+html::-webkit-scrollbar-thumb {
+  background-color: var(--main-color);
+  border-radius: 5rem;
+}
+/* custom scroll bar */
+:root {
+  --main-color:#ff2c1f;
+  --text-color:#020307;
+  --bg-color:#fff;
+}
+/* Navbar */
+header.shadow {
+  background-color: var(--bg-color);
+  box-shadow: 0 0 4px rgb(14 55 54 / 15%);
+}
+header.shadow ul a {
+  color: var(--text-color);
+}
+/* Navbar */
+/* Resbonsive */
+@media (max-width:774px) {
+  header.shadow #menu-icon {
+    color: var(--text-color);
+  }
+  .navbar.active {
+    top: 100%;
+  }
+}
+/* Resbonsive */
